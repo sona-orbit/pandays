@@ -343,3 +343,12 @@ section[id] { scroll-margin-top: 4.5rem; }
 
 @media (max-width: 640px) { .g-icons4 { grid-template-columns: 1fr; } }
 .wall-toggle:focus-visible ~ .wall-more { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* 教學頁：裁到頭的前後對照 */
+.g-crop { border-radius: 32px; padding: clamp(20px, 4.5vw, 40px); }
+.g-crop-pair { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); gap: 16px; align-items: center; margin-bottom: 20px; }
+.g-crop-pair figure { margin: 0; text-align: center; }
+.g-crop-pair img { width: 100%; height: auto; display: block; }
+.g-crop-pair figcaption { margin-top: 10px; font-size: .95rem; color: var(--soft, #6b6560); }
+.g-crop ul { margin: 0; padding-left: 1.2em; line-height: 1.7; }
+@media (max-width: 640px) { .g-crop-pair { grid-template-columns: 1fr; } .g-crop-pair .g-arrow { transform: rotate(90deg); justify-self: center; } }
