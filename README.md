@@ -19,4 +19,4 @@ Pandays is a countdown and anniversary app for iPhone, iPad and Apple Watch. Pic
 - Source of the Pandays website, served by GitHub Pages at https://sona-orbit.github.io/pandays/
 - Home, guide, widgets, privacy and support pages in nine languages: English, 繁體中文, 简体中文, 日本語, 한국어, Español, Deutsch, Français, Português (Brasil).
 - Static HTML and CSS, no build step on this repository. Every widget picture on the site is drawn by the app's own widget code.
-- Published by Sona Orbit. Questions: sona.orbit.hi@gmail.com
+- Published by Sona Orbit. Questions: hello@sonaorbit.app
