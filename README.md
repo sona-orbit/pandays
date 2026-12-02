@@ -2,7 +2,7 @@
 
 Pandays is a countdown and anniversary app for iPhone, iPad and Apple Watch. Pick from 34 illustrated styles, or turn a photo of your pet, your partner or a favorite thing into your own sticker set with numbers, then put it on Home Screen, Lock Screen and Apple Watch widgets. Free, with every feature, and no account needed.
 
-[Website](https://sonaorbit.app/pandays/) · [Guide](https://sonaorbit.app/pandays/guide/) · [Add widgets to your Home Screen and Lock Screen](https://sonaorbit.app/pandays/widgets/) · [Support](https://sonaorbit.app/pandays/support/) · [Privacy](https://sonaorbit.app/pandays/privacy/)
+[Website](https://sona-orbit.github.io/pandays/) · [Guide](https://sona-orbit.github.io/pandays/guide/) · [Add widgets to your Home Screen and Lock Screen](https://sona-orbit.github.io/pandays/widgets/) · [Support](https://sona-orbit.github.io/pandays/support/) · [Privacy](https://sona-orbit.github.io/pandays/privacy/)
 
 ## Features
 
@@ -16,7 +16,7 @@ Pandays is a countdown and anniversary app for iPhone, iPad and Apple Watch. Pic
 
 ## About this repository
 
-- Source of the Pandays website, served by GitHub Pages at https://sonaorbit.app/pandays/
+- Source of the Pandays website, served by GitHub Pages at https://sona-orbit.github.io/pandays/
 - Home, guide, widgets, privacy and support pages in nine languages: English, 繁體中文, 简体中文, 日本語, 한국어, Español, Deutsch, Français, Português (Brasil).
 - Static HTML and CSS, no build step on this repository. Every widget picture on the site is drawn by the app's own widget code.
 - Published by Sona Orbit. Questions: sona.orbit.hi@gmail.com
